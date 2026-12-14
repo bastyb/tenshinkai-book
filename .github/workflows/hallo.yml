@@ -5,8 +5,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Projekt herunterladen
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
       - name: Dateien anzeigen
         run: ls
       - name: Gruss ausgeben
-        run: echo "Mein erster Workflow läuft!"
+        run: echo "Mein erster Workflow läuft!"  
+        
+  pruefung:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Datum anzeigen
+        run: date
